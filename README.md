@@ -33,7 +33,7 @@ OBJ, PLY, AMF und STEP sind noch nicht enthalten. Die Architektur ist [darauf vo
 
 ## Installation
 
-1. `3D-Explorer-Thumbnails-<Version>-Setup-x64.exe` von der Release-Seite herunterladen und starten.
+1. `3D-Explorer-Thumbnails-<Version>-Setup-x64.exe` von der [Release-Seite](https://github.com/PrintModz/3D-Explorer-Thumbnails/releases/latest) herunterladen und starten.
 2. Fertig. Ordner mit STL- oder 3MF-Dateien öffnen und eine Symbolansicht wählen.
 
 Ausführlich, auch zur portablen Variante: [Installationsanleitung](docs/INSTALLATION.md) · [Deinstallation](docs/DEINSTALLATION.md)

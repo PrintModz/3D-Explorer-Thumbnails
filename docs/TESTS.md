@@ -20,13 +20,13 @@ Stand: Version 1.0.0, 30.12.2026, Windows 11 Home (Build 26300, x64), MSVC v143 
 | Thumbnail-Cache zurücksetzen (`/clearcache`) | von 317 MB auf 5 MB in 1,1 s, Explorer lief weiter, Bilder neu erzeugt |
 | Einstellungsprogramm im Klicktest: Formate, Farbauswahl, Qualität, Transparenz, Standardwerte, Übernehmen, Registrieren, Deregistrieren, Cache, Tastatur | funktioniert; gespeicherte Farbe und Formate in der Registry geprüft, Qualität und Transparenz nur im Fenster |
 | Vorschaufenster im Explorer: STL, 3MF, defekte und leere Datei, schneller Wechsel, Größenänderung | zeichnet korrekt |
+| GitHub-Actions-Workflow: Build und Tests (Debug, Release), Installer und portables Paket | erfolgreich |
 
 ## Nicht durchgeführt
 
 - Neustart von Windows. Die Registrierung ist dauerhaft in `HKEY_CURRENT_USER` gespeichert; praktisch geprüft wurde das noch nicht.
 - Windows 10 und ältere Hardware.
 - Drehen mit der Maus im Vorschaufenster des Explorers.
-- GitHub-Actions-Workflow; er läuft erst nach der Veröffentlichung auf GitHub.
 - Echte Dateien aus PrusaSlicer mit Mehrfarbdruck (nur nachgebildete Testdaten).
 
 ## Bekannte Eigenheiten von Windows
