@@ -1,0 +1,34 @@
+#pragma code_page(65001)
+#include <winres.h>
+#include "resource.h"
+#include "../platform/version.h"
+
+IDI_APP ICON "app.ico"
+
+#include "lang/strings_de.rc"
+
+LANGUAGE LANG_GERMAN, SUBLANG_NEUTRAL
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION E3DT_VERSION_MAJOR, E3DT_VERSION_MINOR, E3DT_VERSION_PATCH, 0
+PRODUCTVERSION E3DT_VERSION_MAJOR, E3DT_VERSION_MINOR, E3DT_VERSION_PATCH, 0
+FILEFLAGSMASK 0x3fL
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040704b0"
+        BEGIN
+            VALUE "FileDescription", "3D Explorer Thumbnails - Einstellungen"
+            VALUE "FileVersion", E3DT_VERSION_STRING
+            VALUE "LegalCopyright", "MIT-Lizenz"
+            VALUE "OriginalFilename", "3DExplorerThumbnails.exe"
+            VALUE "ProductName", E3DT_PRODUCT_NAME
+            VALUE "ProductVersion", E3DT_VERSION_STRING
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x407, 1200
+    END
+END

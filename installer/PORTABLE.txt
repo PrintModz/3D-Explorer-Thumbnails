@@ -1,0 +1,18 @@
+﻿3D Explorer Thumbnails – portable Variante
+==========================================
+
+Einrichten
+  1. Diesen Ordner an einen dauerhaften Ort kopieren (z. B. C:\Tools\3DExplorerThumbnails).
+     Windows lädt die Erweiterung von dort; der Ordner darf danach nicht verschoben werden.
+  2. 3DExplorerThumbnails.exe starten und auf „Registrieren“ klicken.
+
+Entfernen
+  1. In 3DExplorerThumbnails.exe auf „Deregistrieren“ klicken.
+  2. Den Ordner löschen. Meldet Windows, die DLL sei in Verwendung, einige Sekunden warten.
+
+Kommandozeile (optional, jeweils mit /quiet ohne Meldungen)
+  3DExplorerThumbnails.exe /register     registrieren
+  3DExplorerThumbnails.exe /unregister   deregistrieren, Einstellungen behalten
+  3DExplorerThumbnails.exe /uninstall    deregistrieren und Einstellungen löschen
+  3DExplorerThumbnails.exe /clearcache   Thumbnail-Cache zurücksetzen
+  3DExplorerThumbnails.exe /status       Status anzeigen (Exitcode 0 = aktiv)

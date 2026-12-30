@@ -1,0 +1,59 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        configuration: [Debug, Release]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Projektmappe bauen
+        shell: pwsh
+        run: ./scripts/build.ps1 -Configuration ${{ matrix.configuration }}
+      - name: Tests ausführen
+        shell: pwsh
+        run: ./scripts/test.ps1 -Configuration ${{ matrix.configuration }}
+      - name: Inno Setup bereitstellen
+        if: matrix.configuration == 'Release'
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup --no-progress -y }
+      - name: Installer und portables Paket erstellen
+        if: matrix.configuration == 'Release'
+        shell: pwsh
+        run: ./scripts/package.ps1
+      - uses: actions/upload-artifact@v4
+        if: matrix.configuration == 'Release'
+        with:
+          name: 3D-Explorer-Thumbnails
+          path: out/dist/*
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: windows-2022
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: 3D-Explorer-Thumbnails
+          path: dist
+      - name: Entwurf einer Veröffentlichung anlegen
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create $env:TAG (Get-ChildItem dist -File).FullName --repo $env:GITHUB_REPOSITORY --draft --title "3D Explorer Thumbnails $env:TAG" --generate-notes

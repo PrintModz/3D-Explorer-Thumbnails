@@ -1,0 +1,7 @@
+/out/
+.vs/
+*.user
+*.suo
+*.aps
+*.VC.db
+ipch/

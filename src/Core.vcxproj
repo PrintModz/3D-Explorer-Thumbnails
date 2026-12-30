@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6F1C2C52-0C0B-4C3A-9B5B-2B4D5C1F1A01}</ProjectGuid>
+    <RootNamespace>Core</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset Condition="'$(VisualStudioVersion)'=='17.0'">v143</PlatformToolset>
+    <PlatformToolset Condition="'$(PlatformToolset)'==''">$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\build\common.props" />
+  <PropertyGroup><TargetName>Core</TargetName></PropertyGroup>
+  <ItemGroup>
+    <ClCompile Include="core/inflate.cpp" />
+    <ClCompile Include="core/model_loader.cpp" />
+    <ClCompile Include="core/renderer.cpp" />
+    <ClCompile Include="core/stl_loader.cpp" />
+    <ClCompile Include="core/threemf_loader.cpp" />
+    <ClCompile Include="core/xml_reader.cpp" />
+    <ClCompile Include="core/zip_archive.cpp" />
+    <ClInclude Include="core/inflate.h" />
+    <ClInclude Include="core/io.h" />
+    <ClInclude Include="core/math3d.h" />
+    <ClInclude Include="core/model_loader.h" />
+    <ClInclude Include="core/numparse.h" />
+    <ClInclude Include="core/renderer.h" />
+    <ClInclude Include="core/scene.h" />
+    <ClInclude Include="core/xml_reader.h" />
+    <ClInclude Include="core/zip_archive.h" />
+    <ClCompile Include="platform/registration.cpp" />
+    <ClCompile Include="platform/registry.cpp" />
+    <ClCompile Include="platform/settings.cpp" />
+    <ClCompile Include="platform/thumbnail.cpp" />
+    <ClInclude Include="platform/identity.h" />
+    <ClInclude Include="platform/registration.h" />
+    <ClInclude Include="platform/registry.h" />
+    <ClInclude Include="platform/settings.h" />
+    <ClInclude Include="platform/thumbnail.h" />
+    <ClInclude Include="platform/win.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

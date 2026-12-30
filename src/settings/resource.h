@@ -1,0 +1,43 @@
+#pragma once
+#define IDI_APP 1
+
+// Texte: je Sprache eine STRINGTABLE in lang/. Windows wählt automatisch die Anzeigesprache.
+#define IDS_TITLE 100
+#define IDS_SUBTITLE 101
+#define IDS_CARD_FORMATS 102
+#define IDS_STL 103
+#define IDS_3MF 104
+#define IDS_CARD_LOOK 105
+#define IDS_BACKGROUND 106
+#define IDS_MODEL 107
+#define IDS_TRANSPARENT 108
+#define IDS_FILECOLORS 109
+#define IDS_QUALITY 110
+#define IDS_QUALITY_LOW 111
+#define IDS_QUALITY_STD 112
+#define IDS_QUALITY_HIGH 113
+#define IDS_CARD_SHELL 114
+#define IDS_REGISTER 115
+#define IDS_UNREGISTER 116
+#define IDS_CARD_CACHE 117
+#define IDS_CACHE_HINT 118
+#define IDS_CLEAR_CACHE 119
+#define IDS_CARD_PREVIEW 120
+#define IDS_DEFAULTS 121
+#define IDS_APPLY 122
+#define IDS_CLOSE 123
+#define IDS_ST_ACTIVE 130
+#define IDS_ST_PARTIAL 131
+#define IDS_ST_OFF 132
+#define IDS_ST_BROKEN 133
+#define IDS_ST_ICONSONLY 134
+#define IDS_FMT_ACTIVE 135
+#define IDS_FMT_DISABLED 136
+#define IDS_FMT_FOREIGN 137
+#define IDS_ASK_CLEAR 140
+#define IDS_CACHE_DONE 141
+#define IDS_CACHE_FAILED 142
+#define IDS_REG_FAILED 143
+#define IDS_DLL_MISSING 144
+#define IDS_SAVE_FAILED 145
+#define IDS_ASK_CLEAR_OFF 146
